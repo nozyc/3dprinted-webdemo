@@ -1,0 +1,75 @@
+<section>
+    <style>
+        .article {
+            width: 80%;
+            margin-left: auto;
+            margin-right: auto;
+            background-color: rgb(40, 40, 45);
+            border-radius: 8px;
+            padding: 32px;
+            margin-bottom: 32px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        .article h1 {
+            font-size: 24px;
+            color: rgb(230, 230, 230);
+            margin-bottom: 16px;
+            text-align: left;
+        }
+
+        .article .content-peek {
+            font-size: 14px;
+            color: rgb(200, 200, 200);
+            line-height: 1.6;
+            margin-bottom: 24px;
+            text-align: left;
+        }
+
+        .article .less-importants {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 16px;
+            border-top: 1px solid rgba(200, 200, 200, 0.2);
+        }
+
+        .article .less-importants p {
+            font-size: 12px;
+            color: rgb(140, 140, 140);
+            margin: 0;
+        }
+
+        .article .less-importants .author {
+            text-align: left;
+        }
+
+        .article .less-importants .date {
+            text-align: right;
+        }
+    </style>
+    <div class="article">
+        <h1>{{article1-header}}</h1>
+        <p class="content-peek">{{article1-content-peek}}</p>
+        <div class="less-importants">
+            <p class="author">{{article1-creator}}</p>
+            <p class="date">{{article1-date}}</p>
+        </div>
+    </div>
+    <div class="article">
+        <h1>{{article2-header}}</h1>
+        <p class="content-peek">{{article2-content-peek}}</p>
+        <div class="less-importants">
+            <p class="author">{{article2-creator}}</p>
+            <p class="date">{{article2-date}}</p>
+        </div>
+    </div>
+    <div class="article">
+        <h1>{{article3-header}}</h1>
+        <p class="content-peek">{{article3-content-peek}}</p>
+        <div class="less-importants">
+            <p class="author">{{article3-creator}}</p>
+            <p class="date">{{article3-date}}</p>
+        </div>
+    </div>
+</section>

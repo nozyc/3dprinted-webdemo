@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>{{title}}</title>
+    <meta name="keywords" content="{{keyword}}">
+    <link rel="stylesheet" href="/style/main.css">
+</head>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        font-family: Arial, sans-serif;
+        background: #19191c;
+        background: linear-gradient(163deg, rgba(28, 28, 32, 1) 0%, rgba(25, 25, 30, 1) 33%);
+    }
+
+    header {
+        background-color: rgb(40, 40, 45);
+        color: whitesmoke;
+        padding: 1rem 2rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: sticky;
+        top: 0;
+        width: 100%;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+    }
+
+    header p {
+        font-size: 1.5rem;
+        font-weight: bold;
+        margin: 0;
+    }
+
+    header nav {
+        display: flex;
+        gap: 2rem;
+    }
+
+    header nav a {
+        color: whitesmoke;
+        text-decoration: none;
+        font-size: 1rem;
+        transition: color 0.3s ease;
+    }
+
+    header nav a:hover {
+        color: #4a9eff;
+    }
+
+    main {
+        margin-top: 125px;
+        max-width: 1200px;
+        width: 100%;
+        color: rgb(200, 200, 200);
+        min-height: 80vh;
+        text-align: center;
+    }
+
+    footer {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        text-align: center;
+        color: rgb(200, 200, 200);
+        background-color: rgb(25, 25, 25);
+        padding: 5px 0;
+    }
+
+    footer p {
+        font-size: 16px
+    }
+
+</style>
+<body>
+<header>
+    <p>3dPrinted</p>
+    <nav>
+        <a href="/">Home Page</a>
+        <a href="?site=articles">Articles</a>
+        <a href="?site=contact">Contact</a>
+        <a href="?site=about">About Us</a>
+    </nav>
+</header>
+<main>
+    {{body}}
+</main>
+<footer>
+    <p>This webpage was implemented as an educational demo.</p>
+</footer>
+</body>
+</html>
